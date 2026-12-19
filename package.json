@@ -1,0 +1,29 @@
+{
+  "name": "chinapulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key China NBS macro (PMI/CPI/PPI/M2/GDP/Customs), live A-share/HKEX/ADR quotes, State Council holiday/makeup-workday clock & GB 32100-2015 USCC KYB engine via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "chinapulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "china",
+    "nbs",
+    "pmi",
+    "a-shares",
+    "uscc",
+    "gb32100",
+    "cny",
+    "kyb",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
