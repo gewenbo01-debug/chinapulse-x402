@@ -1,5 +1,7 @@
 # ChinaPulse x402
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-chinapulse-x402-29ab10f8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-chinapulse-x402-29ab10f8)
+
 Zero-API-key China NBS macro (`PMI`, `CPI`, `PPI`, `M2`, `GDP`, `Customs` via Eastmoney Datacenter with World Bank failover + live CNY FX), real-time A-share/HKEX/ADR quotes with Beijing trading session & State Council Tiaoxiu holiday clock, and GB 32100-2015 USCC Mod-31 KYB validation via **Base USDC x402** & **Streamable HTTP / stdio MCP**.
 
 - **Live:** https://china.psyverse.fun
